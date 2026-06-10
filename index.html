@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Violencia Digital y Redes Sociales</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f7fc;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+font-size:2.2rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.1rem;
+}
+
+nav{
+background:#14213d;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#fca311;
+}
+
+section{
+padding:40px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+color:#1e3c72;
+margin-bottom:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+button{
+background:#1e3c72;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+margin-top:15px;
+}
+
+button:hover{
+background:#2a5298;
+}
+
+#mensaje{
+margin-top:15px;
+font-weight:bold;
+color:#1e3c72;
+}
+
+footer{
+background:#14213d;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Violencia Digital y Redes Sociales</h1>
+<p>Proyecto elaborado por Saucedo</p>
+</header>
+
+<nav>
+<a href="#quees">¿Qué es?</a>
+<a href="#tipos">Tipos</a>
+<a href="#prevencion">Prevención</a>
+<a href="#conclusion">Conclusión</a>
+</nav>
+
+<section id="quees">
+<h2>¿Qué es la violencia digital?</h2>
+
+<p>
+La violencia digital consiste en acciones realizadas mediante internet,
+redes sociales o dispositivos electrónicos con el objetivo de dañar,
+acosar, intimidar o afectar emocionalmente a una persona.
+</p>
+</section>
+
+<section id="tipos">
+<h2>Tipos de violencia digital</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📱 Ciberacoso</h3>
+<p>Mensajes ofensivos, amenazas o burlas constantes en línea.</p>
+</div>
+
+<div class="card">
+<h3>🕵️ Suplantación</h3>
+<p>Cuando alguien se hace pasar por otra persona en internet.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Difusión privada</h3>
+<p>Compartir fotos o información personal sin autorización.</p>
+</div>
+
+<div class="card">
+<h3>💬 Discurso de odio</h3>
+<p>Publicaciones que promueven discriminación o violencia.</p>
+</div>
+
+</div>
+</section>
+
+<section id="prevencion">
+<h2>¿Cómo prevenirla?</h2>
+
+<ul style="margin-left:20px;line-height:2;">
+<li>Configurar la privacidad de las redes sociales.</li>
+<li>No compartir datos personales.</li>
+<li>Bloquear cuentas agresivas.</li>
+<li>Guardar evidencias de los ataques.</li>
+<li>Buscar ayuda de adultos o autoridades.</li>
+</ul>
+
+<button onclick="mostrarMensaje()">
+Haz clic para recibir un consejo
+</button>
+
+<p id="mensaje"></p>
+
+</section>
+
+<section id="conclusion">
+<h2>Conclusión</h2>
+
+<p>
+Las redes sociales son herramientas muy útiles para comunicarnos,
+aprender y compartir experiencias. Sin embargo, es importante usarlas
+de manera responsable para evitar situaciones de violencia digital y
+promover el respeto entre todos los usuarios.
+</p>
+
+</section>
+
+<footer>
+Proyecto realizado por Saucedo | 2026
+</footer>
+
+<script>
+function mostrarMensaje(){
+document.getElementById("mensaje").innerHTML =
+"✅ Recuerda: piensa antes de publicar y respeta a los demás en internet.";
+}
+</script>
+
+</body>
+</html>
